@@ -7,6 +7,7 @@ This is a macro that should be called by AutoHotKey but the adventurous can call
 AUTOHOTKEY V1.1 FUNCTION
 
 UnzipAndDelete:
+
 	sel := Explorer_GetSelected()
 
 	run cmd.exe
